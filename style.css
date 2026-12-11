@@ -12,7 +12,7 @@
     font-weight: bold;
 }
 .pagination a:hover:not(.active){
-    background-color: rgb(84, 85, 84);
+    background-color: rgb(211, 211, 211);
     border-radius: 5px;
 
 }
