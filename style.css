@@ -8,7 +8,7 @@
     display: inline-block;
 }
 .pagination a.active{
-    background-color:seagreen;
+    background-color:yellow;
     font-weight: bold;
 }
 .pagination a:hover:not(.active){
